@@ -1,0 +1,5 @@
+landing/
+log_pendientes/
+.env
+*.part
+__pycache__/
